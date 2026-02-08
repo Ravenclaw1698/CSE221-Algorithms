@@ -1,0 +1,7 @@
+echo "# CSE221-Algorithms" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Ravenclaw1698/CSE221-Algorithms.git
+git push -u origin main
